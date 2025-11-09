@@ -1,0 +1,64 @@
+page,line,line_text
+1,1,Item 66/20 - Annexure - 16
+1,5,Course code Course Title L T P C
+1,6,BCSE207L Programming for Data Science 2 0 0 2
+1,7,Pre-requisite NIL Syllabus version
+1,8,1.0
+1,9,Course Objectives
+1,10,1. To provide necessary knowledge on data manipulation and to perform analysis on
+1,11,the practical problems using a programming approach.
+1,12,2. To generate report and visualize the results in graphical form using programming
+1,13,tools.
+1,14,3. To learn and implement R programs for data science.
+1,16,Course Outcome
+1,17,"Upon completion of the course, the student will be able to"
+1,18,1. Engrave and use R language to solve problems.
+1,19,2. Design a suitable form for analysis from real-time data.
+1,20,3. Formulate insights from the data through statistical inferences.
+1,21,"4. Evaluate and visualize the results, analyze the performance of the models."
+1,23,Module:1 Functions in R 2 hours
+1,24,"Programming with R- Running R Code - Including Comments - Defining Variables,"
+1,25,Functions -Built-in R Functions - Loading Functions - Writing Functions - Using Conditional
+1,26,Statements.
+1,27,Module:2 Vectors and Lists 3 hours
+1,28,"Vector - Vectorized Operations - Vector Indices - Vector Filtering - Modifying Vectors, Lists -"
+1,29,Creating Lists - Accessing List Elements - Modifying Lists- Applying Functions to Lists with
+1,30,lapply().
+1,31,Module:3 Data Wrangling 4 hours
+1,32,Understanding Data - The Data Generation Process - Finding Data - Types of Data -
+1,33,Interpreting Data - Using Data to Answer Questions - Data Frames - Working with Data
+1,34,Frames -Working with CSV Data.
+1,35,Module:4 Manipulating Data with dplyr and tidyr 5 hours
+1,36,Data Manipulation - Core dplyr Functions- Performing Sequential Operations -Analyzing
+1,37,Data Frames by Group - Joining Data Frames Together - dplyr in Action: Analyzing Flight
+1,38,Data- Reshaping Data with tidyr -From Columns to Rows: gather() - From Rows to
+1,39,Columns: spread() - tidyr in Action: Exploring Educational Statistics.
+1,40,Module:5 Accessing Databases and Web APIs 5 hours
+1,41,An Overview of Relational Databases -A Taste of SQL-Accessing a Database from R -
+1,42,Accessing Web APIs -RESTful Requests -Accessing Web APIs from R -Processing JSON
+1,43,Data -APIs in Action: Finding Cuban Food in Seattle.
+1,44,Module:6 Data Visualization 6 hours
+1,45,Designing Data Visualizations - The Purpose of Visualization - Selecting Visual Layouts -
+1,46,Choosing Effective Graphical Encodings - Expressive Data Displays - Enhancing Aesthetics
+1,47,- Creating Visualizations with ggplot2- A Grammar of Graphics - Basic Plotting with ggplot2 -
+1,48,Complex Layouts and Customization - Building Maps- ggplot2 in Action: A case study.
+1,49,Module:7 Interactive Visualization in R 3 hours
+1,50,The Plotly Package - The Rbokeh Package - The Leaflet Package - Interactive Visualization
+1,51,in Action: Exploring Changes to the City of Seattle.
+1,52,Module:8 Contemporary Issues 2 hours
+1,54,Total Lecture hours: 30 hours
+1,56,Text Book(s)
+1,57,"1. Michael Freeman and Joel Ross, Programming Skills for Data Science: Start Writing"
+1,61,Proceedings of the 66th Academic Council (16.06.2022) 324
+2,62,Item 66/20 - Annexure - 16
+2,66,"Code to Wrangle, Analyze, and Visualize Data with R, Addison-Wesley, 2018."
+2,67,Reference Books
+2,68,"Benjamin S. Baumer, Daniel T. Kaplan and Nicholas J. Horton, Modern Data Science"
+2,69,1.
+2,70,"with R, Chapman and Hall/CRC, 2021."
+2,71,"2. John Mount and Nina Zumel, Practical Data Science with R, 2nd edition, Wiley, 2019."
+2,72,"Mode of Evaluation : Continuous Assessment Tests, Quizzes, Assignment, Final"
+2,73,Assessment Test
+2,74,Recommended by Board of Studies 12-05-2022
+2,75,Approved by Academic Council No. 66 Date 16-06-2022
+2,80,Proceedings of the 66th Academic Council (16.06.2022) 325

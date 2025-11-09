@@ -1,0 +1,9 @@
+block_id,module_no,module_name,duration,content
+5,1,Functions in R,2 hours,"Programming with R- Running R Code - Including Comments - Defining Variables, Functions -Built-in R Functions - Loading Functions - Writing Functions - Using Conditional Statements."
+6,2,Vectors and Lists,3 hours,"Vector - Vectorized Operations - Vector Indices - Vector Filtering - Modifying Vectors, Lists - Creating Lists - Accessing List Elements - Modifying Lists- Applying Functions to Lists with lapply()."
+7,3,Data Wrangling,4 hours,Understanding Data - The Data Generation Process - Finding Data - Types of Data - Interpreting Data - Using Data to Answer Questions - Data Frames - Working with Data Frames -Working with CSV Data.
+8,4,Manipulating Data with dplyr and tidyr,5 hours,Data Manipulation - Core dplyr Functions- Performing Sequential Operations -Analyzing Data Frames by Group - Joining Data Frames Together - dplyr in Action: Analyzing Flight Data- Reshaping Data with tidyr -From Columns to Rows: gather() - From Rows to Columns: spread() - tidyr in Action: Exploring Educational Statistics.
+9,5,Accessing Databases and Web APIs,5 hours,An Overview of Relational Databases -A Taste of SQL-Accessing a Database from R - Accessing Web APIs -RESTful Requests -Accessing Web APIs from R -Processing JSON Data -APIs in Action: Finding Cuban Food in Seattle.
+10,6,Data Visualization,6 hours,Designing Data Visualizations - The Purpose of Visualization - Selecting Visual Layouts - Choosing Effective Graphical Encodings - Expressive Data Displays - Enhancing Aesthetics - Creating Visualizations with ggplot2- A Grammar of Graphics - Basic Plotting with ggplot2 - Complex Layouts and Customization - Building Maps- ggplot2 in Action: A case study.
+11,7,Interactive Visualization in R,3 hours,The Plotly Package - The Rbokeh Package - The Leaflet Package - Interactive Visualization in Action: Exploring Changes to the City of Seattle.
+12,8,Contemporary Issues,2 hours,
